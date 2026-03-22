@@ -1,0 +1,21 @@
+{
+  "name": "cypress",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Elizaveta Baklanova",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "testDesktop": "npx cypress run --config-file cypress.desktop.config.js",
+    "testMobile": "npx cypress run --config-file cypress.mobile.config.js",
+    "testChromeHeaded": "cypress run --headed --browser chrome",
+    "testChromeHeadless": "cypress run --headless --browser chrome",
+    "testFirefoxHeaded": "cypress run --headed --browser firefox",
+    "testFirefoxHeadless": "cypress run --headless --browser firefox"
+  },
+  "dependencies": {
+    "cypress": "^15.11.0"
+  },
+  "devDependencies": {}
+}
